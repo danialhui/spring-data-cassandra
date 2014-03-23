@@ -12,3 +12,5 @@ build
 .project
 .settings
 .cassandra
+config.bat
+node_modules
